@@ -1,0 +1,27 @@
+{
+  "name": "html-to-image-cli",
+  "version": "1.0.0",
+  "description": "A simple and practical CLI tool to convert HTML to images",
+  "main": "src/index.js",
+  "bin": {
+    "html2img": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "html",
+    "image",
+    "png",
+    "screenshot",
+    "cli",
+    "convert"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2"
+  }
+}
